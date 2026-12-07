@@ -7,7 +7,7 @@ name = "Jellyfin Vue Client"
 description.en = "Modern web client for Jellyfin"
 description.fr = "Client web moderne pour Jellyfin"
 
-version = "2026.11.21~ynh1"
+version = "2026.12.02~ynh1"
 
 maintainers = []
 
@@ -48,8 +48,8 @@ ram.runtime = "0M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/jellyfin/jellyfin-vue/archive/a3e4bd5afd26d6a050b6e57d94a3a117ae0188a8.tar.gz"
-    sha256 = "c77245e6596044ad8b21996eb2f08423050e4757bc9dd2567d52793333d7c42f"
+    url = "https://github.com/jellyfin/jellyfin-vue/archive/112c143f91b7c65c2d9425e4d3292cd46bb458f9.tar.gz"
+    sha256 = "2ec0cc03e309c6ba60a6496ca5d26c2610a7a314cda2e8b3fa1d1db875f1755d"
 
     autoupdate.upstream = "https://github.com/jellyfin/jellyfin-vue/"
     autoupdate.strategy = "latest_github_commit"
